@@ -1,0 +1,6 @@
+{
+  "name": "sms-gate-opener",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Twilio SMS webhook that triggers IFTTT gate opener events"
+}
